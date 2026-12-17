@@ -11,10 +11,10 @@ Desenvolvo sistemas web, aplicativos (PWA) e automações, do banco de dados à 
 
 ## 🛠️ Tecnologias
 
-**Back-end:** PHP, Laravel, Python (Flask, scikit-learn), SQLite, MySQL/MariaDB, PostgreSQL
-**Front-end:** JavaScript, HTML, CSS, Tailwind, Vue.js, PWA (instalável, offline)
-**Integrações:** Hotmart (webhooks), Mercado Pago (Pix), WhatsApp, OpenAI, Brevo (e-mail), Bunny Stream, Cloudflare
-**Infra:** Linux (VPS), Docker, Gunicorn, DirectAdmin, Git
+- **Back-end:** PHP, Laravel, Python (Flask, scikit-learn), SQLite, MySQL/MariaDB, PostgreSQL
+- **Front-end:** JavaScript, HTML, CSS, Tailwind, Vue.js, PWA (instalável, offline)
+- **Integrações:** Hotmart (webhooks), Mercado Pago (Pix), WhatsApp, OpenAI, Brevo (e-mail), Bunny Stream, Cloudflare
+- **Infra:** Linux (VPS), Docker, Gunicorn, DirectAdmin, Git
 
 ---
 
